@@ -10,7 +10,7 @@ function LoanTypes() {
         <div className='loanTypes-title-container'>
             <div className='lttc'>
                 <p>
-                    <span className='lt-first'>As your mortage broker:</span>
+                    <span className='lt-first'>As your mortgage broker:</span>
                     <span className='lt-second'> I have access to over</span>
                     <span className='lt-third'> 200</span>
                     <span className='lt-fourth'> mortgage lenders</span>
